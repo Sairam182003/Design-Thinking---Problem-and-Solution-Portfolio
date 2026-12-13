@@ -7,4 +7,4 @@ https://miro.com/app/board/uXjVH3bcGjY=/?share_link_id=498744426344
 
 SOLUTION PORTFOLIO
 
-https://miro.com/app/board/uXjVH3bcGjY=/?share_link_id=498744426344
+https://miro.com/app/board/uXjVHiWt79g=/?share_link_id=690376121600
